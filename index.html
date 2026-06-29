@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arch Garden | Nishihara Kumamoto Apartments</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+    <div class="logo">ARCH GARDEN</div>
+
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <button class="lang-btn" onclick="toggleLanguage()">JP / EN</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#about" onclick="closeMenu()" data-en="About" data-jp="概要">About</a></li>
+        <li><a href="#why" onclick="closeMenu()" data-en="Why Stay" data-jp="選ぶ理由">Why Stay</a></li>
+        <li><a href="#checkin" onclick="closeMenu()" data-en="Check-in" data-jp="チェックイン">Check-in</a></li>
+        <li><a href="#location" onclick="closeMenu()" data-en="Location" data-jp="場所">Location</a></li>
+        <li><a href="#gallery" onclick="closeMenu()" data-en="Gallery" data-jp="ギャラリー">Gallery</a></li>
+        <li><a href="#apartments" onclick="closeMenu()" data-en="Apartments" data-jp="アパート">Apartments</a></li>
+        <li><a href="#explore" onclick="closeMenu()" data-en="Explore" data-jp="周辺情報">Explore</a></li>
+        <li><a href="#amenities" onclick="closeMenu()" data-en="Amenities" data-jp="設備">Amenities</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 data-en="Arch Garden" data-jp="アーチガーデン">Arch Garden</h1>
+        <p data-en="Relax in modern, comfortable apartments in the heart of Nishihara, Kumamoto. Enjoy fully equipped accommodation with free parking, a complete kitchen, comfortable bedding for up to four guests, and everything you need for a relaxing stay—whether you're visiting for business, sightseeing, or a family holiday."
+           data-jp="熊本県西原町の快適でモダンなアパートメントへようこそ。無料駐車場、充実したキッチン、4名様まで宿泊可能な快適な寝具など、ビジネス・観光・ご家族での滞在に必要な設備を備えた、くつろぎの空間をご提供します。">
+            Relax in modern, comfortable apartments in the heart of Nishihara, Kumamoto. Enjoy fully equipped accommodation with free parking, a complete kitchen, comfortable bedding for up to four guests, and everything you need for a relaxing stay—whether you're visiting for business, sightseeing, or a family holiday.
+        </p>
+
+        <a href="#apartments" class="hero-button" data-en="View Apartments" data-jp="部屋を見る">
+            View Apartments
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <h2 data-en="Welcome to Arch Garden" data-jp="アーチガーデンへようこそ">Welcome to Arch Garden</h2>
+        <p data-en="Modern self-contained apartments designed for comfort, convenience, and long or short stays in Kumamoto."
+           data-jp="熊本での長期・短期滞在に最適な、快適で便利なモダンアパートメントです。">
+            Modern self-contained apartments designed for comfort, convenience, and long or short stays in Kumamoto.
+        </p>
+    </div>
+</section>
+
+<!-- WHY STAY -->
+<section id="why">
+    <div class="container">
+        <h2 data-en="Why Stay at Arch Garden" data-jp="アーチガーデンを選ぶ理由">
+            Why Stay at Arch Garden
+        </h2>
+
+        <div class="why-grid">
+            <div class="why-card">🏠 <span data-en="Fully equipped apartments" data-jp="設備完備のアパート">Fully equipped apartments</span></div>
+            <div class="why-card">🚗 <span data-en="Free parking on site" data-jp="無料駐車場あり">Free parking on site</span></div>
+            <div class="why-card">🌿 <span data-en="Quiet residential area" data-jp="静かな住宅街">Quiet residential area</span></div>
+            <div class="why-card">👨‍👩‍👧‍👦 <span data-en="Great for families and groups" data-jp="家族・グループに最適">Great for families and groups</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- CHECK-IN -->
+<section id="checkin">
+    <div class="container">
+        <h2 data-en="Check-in & House Rules" data-jp="チェックイン・ハウスルール">
+            Check-in & House Rules
+        </h2>
+
+        <div class="checkin-grid">
+
+            <div class="checkin-card">
+                <h3 data-en="Check-in" data-jp="チェックイン">Check-in</h3>
+                <p data-en="After 3:00 PM" data-jp="15:00以降">After 3:00 PM</p>
+            </div>
+
+            <div class="checkin-card">
+                <h3 data-en="Check-out" data-jp="チェックアウト">Check-out</h3>
+                <p data-en="Before 10:00 AM" data-jp="10:00まで">Before 10:00 AM</p>
+            </div>
+
+            <div class="checkin-card">
+                <h3 data-en="Parking" data-jp="駐車場">Parking</h3>
+                <p data-en="Free on-site parking available" data-jp="敷地内無料駐車場あり">Free on-site parking available</p>
+            </div>
+
+            <div class="checkin-card">
+                <h3 data-en="House Rules" data-jp="ルール">House Rules</h3>
+                <p data-en="No smoking inside the apartment" data-jp="室内禁煙">No smoking inside the apartment</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+    <div class="container">
+
+        <h2 data-en="Location & Access" data-jp="場所・アクセス">
+            Location & Access
+        </h2>
+
+        <div class="location-grid">
+
+            <div class="location-card">
+                <h3 data-en="Approximate Location" data-jp="おおよその場所">
+                    Approximate Location
+                </h3>
+                <p data-en="Nishihara, Aso District, Kumamoto, Japan"
+                   data-jp="熊本県阿蘇郡西原町、日本">
+                    Nishihara, Aso District, Kumamoto, Japan
+                </p>
+            </div>
+
+            <div class="location-card">
+                <h3 data-en="Navigation" data-jp="ナビ">
+                    Navigation
+                </h3>
+                <a href="https://www.google.com/maps/place/Nishihara,+Aso+District,+Kumamoto,+Japan/"
+                   target="_blank"
+                   style="color:#2f5d50;font-weight:600;">
+                   Open Google Maps
+                </a>
+            </div>
+
+            <div class="location-card">
+                <h3 data-en="From Airport" data-jp="空港から">
+                    From Airport
+                </h3>
+                <p data-en="25–35 minutes by car from Kumamoto Airport"
+                   data-jp="熊本空港から車で25〜35分">
+                    25–35 minutes by car from Kumamoto Airport
+                </p>
+            </div>
+
+            <div class="location-card">
+                <h3 data-en="Access" data-jp="アクセス">
+                    Access
+                </h3>
+                <p data-en="Car recommended. Free parking available on site."
+                   data-jp="車推奨。敷地内無料駐車場あり。">
+                    Car recommended. Free parking available on site.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="map-box">
+            <iframe
+                src="https://www.google.com/maps?q=Nishihara,Aso+District,Kumamoto&output=embed"
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+    <div class="container">
+        <h2 data-en="Amenities" data-jp="設備">Amenities</h2>
+
+        <div class="amenity-grid">
+            <div class="amenity-card">🛏️ <span data-en="2 Single Beds" data-jp="シングルベッド2台">2 Single Beds</span></div>
+            <div class="amenity-card">🛌 <span data-en="2 Futons" data-jp="布団2組">2 Futons</span></div>
+            <div class="amenity-card">🍳 <span data-en="Kitchen" data-jp="キッチン">Kitchen</span></div>
+            <div class="amenity-card">📺 <span data-en="TV" data-jp="テレビ">TV</span></div>
+            <div class="amenity-card">🧺 <span data-en="Washing Machine" data-jp="洗濯機">Washing Machine</span></div>
+            <div class="amenity-card">❄️ <span data-en="Air Conditioning" data-jp="エアコン">Air Conditioning</span></div>
+            <div class="amenity-card">🔥 <span data-en="Heating" data-jp="暖房">Heating</span></div>
+            <div class="amenity-card">🚗 <span data-en="Free Parking" data-jp="無料駐車場">Free Parking</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <div class="container">
+        <h2 data-en="Gallery" data-jp="ギャラリー">Gallery</h2>
+
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="images/gallery/lounge.jpg" onclick="openLightbox(0)"></div>
+            <div class="gallery-item"><img src="images/gallery/kitchen.jpg" onclick="openLightbox(1)"></div>
+            <div class="gallery-item"><img src="images/gallery/bedroom1.jpg" onclick="openLightbox(2)"></div>
+            <div class="gallery-item"><img src="images/gallery/bathroom.jpg" onclick="openLightbox(3)"></div>
+            <div class="gallery-item"><img src="images/gallery/toilet.jpg" onclick="openLightbox(4)"></div>
+            <div class="gallery-item"><img src="images/gallery/entrance.jpg" onclick="openLightbox(5)"></div>
+            <div class="gallery-item"><img src="images/gallery/parking.jpg" onclick="openLightbox(6)"></div>
+        </div>
+    </div>
+</section>
+
+<!-- APARTMENTS -->
+<section id="apartments">
+    <div class="container">
+        <h2 data-en="Choose Your Apartment" data-jp="お部屋を選ぶ">Choose Your Apartment</h2>
+
+        <div class="apartment-grid">
+
+            <div class="apartment-card"><h3>101</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1673687670027710226">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>102</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692400158799356605">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>103</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692405049854766497">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>104</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692406453729370665">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>201</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692407624253027654">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>202</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692408619290822264">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>203</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692409735864857349">Book on Airbnb</a></div>
+            <div class="apartment-card"><h3>204</h3><a target="_blank" href="https://www.airbnb.com.au/rooms/1692410943036249372">Book on Airbnb</a></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore">
+    <div class="container">
+        <h2 data-en="Explore Kumamoto" data-jp="熊本を探索">Explore Kumamoto</h2>
+
+        <div class="youtube-section">
+            <h3 data-en="Travel & Driving Guides" data-jp="旅行・ドライブガイド">Travel & Driving Guides</h3>
+
+            <a target="_blank" href="https://www.youtube.com/@ArchGardenNishihara">
+                Visit YouTube Channel
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+    <span onclick="closeLightbox()" style="color:white;font-size:40px;position:absolute;top:20px;right:30px;cursor:pointer;">×</span>
+    <img id="lightbox-img" class="lightbox-img">
+</div>
+
+<a href="#apartments" class="sticky-book-btn">Book Now</a>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
